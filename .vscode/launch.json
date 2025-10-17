@@ -1,0 +1,12 @@
+{
+    "configurations": [
+        
+        {
+            "name": "chat_app (Flutter ONEPLUS A5000)",
+            "program": "lib/main.dart",
+            "deviceId": "localhost:5565",
+            "request": "launch",
+            "type": "dart"
+        }
+    ]
+}
